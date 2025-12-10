@@ -1,0 +1,13 @@
+jupyter
+notebook
+ipykernel
+jupyterlab
+nbconvert
+ipywidgets
+numpy
+jax
+matplotlib
+ipympl
+jaxtyping
+pydantic
+pandas

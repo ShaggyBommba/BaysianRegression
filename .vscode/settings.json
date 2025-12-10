@@ -1,0 +1,25 @@
+{
+    // Enable linting
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+
+    // Format on save
+    "editor.formatOnSave": true,
+
+    // Set default Python interpreter (update path as needed)
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+
+    // Enable type checking with mypy
+    "python.linting.mypyEnabled": true,
+
+    // Enable auto-completion and IntelliSense
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.useLibraryCodeForTypes": true,
+
+    // Hide folders from the explorer
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.venv": true,
+        "**/.pytest_cache": true
+    }
+}
